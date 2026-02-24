@@ -16,3 +16,5 @@
 [submodule "flow/platforms/p.m.8.k/pdk"]
 	path = flow/platforms/p.m.8.k/pdk
 	url = https://github.com/utah-MFDA/phrozen8k_pdk.git
+  url = https://github.com/utah-MFDA/pcell_generator.git
+
